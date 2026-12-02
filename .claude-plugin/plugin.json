@@ -1,0 +1,5 @@
+{
+  "name": "uv-guard",
+  "version": "0.1.0",
+  "description": "Blocks pip and poetry commands and tells Claude which uv command to use instead"
+}
